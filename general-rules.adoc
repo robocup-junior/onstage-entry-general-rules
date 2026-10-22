@@ -1,4 +1,4 @@
-== RoboCupJunior International 2025 General Rules
+== RoboCupJunior International 2027 General Rules
 
 Please note, that regional, super-regional, and local tournaments may have
 variations or adaptations to these rules to suit their specific
@@ -40,12 +40,9 @@ be able to explain their role during technical judging.
 
 ==== Robot Communication
 
-*Permitted Communication*: Communication between robots during
-gameplay is allowed as long as it uses the 2.4GHz spectrum and its power
-output does not exceed 100 mW EIRP under any circumstances.
+*Permitted Communication*: Communication between robots during competition rounds is allowed as long as it uses the 2.4 GHz spectrum and its power output does not exceed 100 mW EIRP under any circumstances.
 
-*Responsibility*: Teams are responsible for managing their robot
-communication. Spectrum availability is not guaranteed.
+*Responsibility*: Teams are responsible for managing their robot communication. Teams must ensure their wireless equipment and its use comply with host-country regulations. Spectrum availability is not guaranteed.
 
 *Component Communication*: Communication between components of the
 same robot is permitted.
@@ -115,6 +112,8 @@ credit the original creators.
 *Learning Priority*: Teams should prioritize learning and not use
 complete solutions from others. Always pay attention to licensing rules.
 
+==== Acceptable Uses of AI
+Generative AI tools and technologies used to create content in a team's code and documentation (including but not limited to text, figures, images) must be disclosed. The AI system used must be identified and be accompanied by a brief explanation regarding the manner in which the AI system was used to generate the content. The use of AI systems for editing and grammar enhancement or translation to English is common practice and does not need to be specified.
 
 === Spirit and Behavior
 
